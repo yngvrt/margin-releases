@@ -38,6 +38,6 @@ Margin checks for updates once a day and installs them for you, so there is noth
 ## If something doesn't work
 
 - **Open Anyway isn't in Privacy & Security.** Open the disk image, or Margin in Applications, once more, then reopen Privacy & Security. The button shows up for about an hour after a blocked attempt.
-- **Claude usage asks to use a Keychain item.** Margin reads the sign-in Claude Code keeps, to show your usage. When macOS asks, choose **Always Allow** so it asks once, not at every update.
+- **Claude usage says "Open Claude Code to refresh usage".** Margin only reads the sign-in Claude Code keeps, and never changes it, so it needs no Keychain permission and should not ask for your Mac password. When Claude Code's sign-in has run out, open Claude Code once; Margin picks up the new one on its next check. If macOS does ask about a Keychain item, choose **Deny**, then tell us.
 - **A feature asks for a permission.** Margin asks only when you add the widget that needs it, for example Accessibility for the play/pause router. You can change these in **System Settings › Privacy & Security**.
 - **Send Feedback** in the menu-bar mark opens an email with your Margin and macOS versions filled in. **Copy diagnostics** puts the same details on your clipboard. Neither includes names, files or links.
